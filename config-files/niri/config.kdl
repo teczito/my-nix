@@ -79,8 +79,11 @@ input {
         natural-scroll
     }
 
-    // Hyprland's follow_mouse = 1.
-    focus-follows-mouse
+    // Hyprland's follow_mouse = 1, but never for a window that would scroll the
+    // view to focus it. Without the limit, crossing to the next monitor brushes the
+    // partly visible column peeking in at the screen edge, which steals focus on
+    // the monitor being left and scrolls it over.
+    focus-follows-mouse max-scroll-amount="0%"
 }
 
 
