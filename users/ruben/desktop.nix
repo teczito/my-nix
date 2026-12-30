@@ -25,13 +25,14 @@
     {
       home.packages = with pkgs; [
         # freecad
+        # rustdesk
+        # xpdf
         git-cola
         iw
         minicom
-        # rustdesk
+        pdfcraft
         speedcrunch
         vscode
-        xpdf
       ];
 
       programs.bash.shellAliases = {
